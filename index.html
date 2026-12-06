@@ -909,7 +909,7 @@
   .plan.best h3,.plan.best .price{color:#fff6ea}.plan.best .tier{color:var(--gold2)}.plan.best li{border-color:rgba(227,198,144,.2)}.plan.best .price s,.plan.best .price small{color:#d8b8a6}
   .plan.best .btn{background:var(--gold);color:#fff}
   .badge{position:absolute;top:-14px;right:28px;padding:8px 16px;border-radius:999px;background:var(--gold);color:#fff;font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase}
-  .addons{margin-top:56px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .addons{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
   .addons div{padding:20px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.4);font:300 14.5px/1.45 var(--sans);color:var(--ink)}
   .addons b{display:block;font:500 24px var(--serif);color:var(--wine);margin-top:6px}
   .promo{margin-top:30px;text-align:center;padding:20px;border-radius:20px;border:1.5px dashed var(--gold);font:400 16px var(--sans);color:var(--wine)}
@@ -1341,11 +1341,11 @@ const CONFIG = {
   // isi dengan link demo setelah di-upload (kosongkan = tombol demo disembunyikan)
   demos: { pita: '', teddy: '' },
   plans: [
-    { tier: 'Paket i', name: 'Crove Bloom', price: 'Rp69rb', old: 'Rp100rb', features: ['Pilih 1 tema dari katalog', 'Nama, 1 foto & ucapan', 'Mode ketuk / klik', 'Selesai 1×24 jam', 'Link aktif 7 hari', '1× revisi teks'] },
-    { tier: 'Paket ii', name: 'Crove Velvet', price: 'Rp129rb', old: 'Rp159rb', best: true, features: ['Semua di Crove Bloom', 'Sensor tangan (kamera)', 'Hingga 3 foto stiker', 'Warna & musik pilihan', 'Link aktif 10 hari', '2× revisi'] },
-    { tier: 'Paket iii', name: 'Crove Royale', price: 'Rp349rb', from: 'mulai dari', features: ['Konsep & cerita custom', 'Karakter / maskot khusus', 'Foto & ucapan sepuasnya', 'Link aktif 15 hari', 'Video rekaman kado', 'Revisi hingga puas'] },
+    { tier: 'Paket i', name: 'Crove Bloom', price: 'Rp69rb', old: 'Rp100rb', features: ['Pilih 1 tema dari katalog', 'Nama, 1 foto & ucapan', 'Mode ketuk / klik', 'Selesai 1×24 jam', 'Link aktif 10 hari', '1× revisi teks'] },
+    { tier: 'Paket ii', name: 'Crove Velvet', price: 'Rp129rb', old: 'Rp159rb', best: true, features: ['Semua di Crove Bloom', 'Sensor tangan (kamera)', 'Hingga 3 foto stiker', 'Warna & musik pilihan', 'Link aktif 20 hari', '2× revisi'] },
+    { tier: 'Paket iii', name: 'Crove Royale', price: 'Rp349rb', from: 'mulai dari', features: ['Konsep & cerita custom', 'Karakter / maskot khusus', 'Foto & ucapan sepuasnya', 'Link aktif 1 bulan', 'Video rekaman kado', 'Revisi hingga puas'] },
   ],
-  addons: [['Pengerjaan kilat 6 jam', '+Rp25rb'], ['Video rekaman kado (MP4)', '+Rp20rb'], ['Foto tambahan', '+Rp10rb/foto'], ['Pesan suara dari kamu', '+Rp15rb'], ['Kartu QR cetak', '+Rp15rb']],
+  addons: [['Pengerjaan kilat 6 jam', '+Rp25rb'], ['Video rekaman kado (MP4)', '+Rp20rb'], ['Foto tambahan', '+Rp10rb/foto'], ['Pesan suara dari kamu', '+Rp15rb'], ['Kartu QR cetak', '+Rp15rb'], ['Perpanjang link 7 hari', '+Rp10rb'], ['Perpanjang link 30 hari', '+Rp25rb']],
   promo: '<b>Promo perkenalan:</b> diskon 5% untuk 20 pemesan pertama',
   steps: [['Kunjungi link di bio', 'Intip katalog tema & contoh kadonya lebih dulu'], ['Sapa kami lewat DM', 'Ceritakan momen spesial yang ingin kamu rayakan'],
     ['Pilih tema & paket', 'Crove Bloom, Velvet, atau Royale, sesuai rasa'], ['Kirim foto & ucapan', 'Nama penerima, foto terbaik, dan kata dari hati'],
@@ -1358,7 +1358,7 @@ const CONFIG = {
     ['Bagaimana kalau penerima tidak mau menyalakan kamera?', 'Tidak masalah. Semua kado tetap bisa dibuka dengan ketuk dan geser di layar. Sensor tangan hanya pilihan tambahan.', ['tidak mau', 'tanpa kamera', 'gak mau', 'ga mau', 'izin', 'matikan']],
     ['Apakah kamera merekam penerima?', 'Tidak. Kamera hanya membaca gerakan tangan langsung di perangkat penerima, tidak direkam, dan tidak dikirim ke mana pun.', ['rekam', 'merekam', 'privasi', 'aman', 'kamera']],
     ['Berapa lama pengerjaannya?', 'Paket reguler selesai dalam 1×24 jam setelah data lengkap. Butuh lebih cepat? Ada pengerjaan kilat 6 jam (+Rp25rb).', ['lama', 'pengerjaan', 'selesai', 'jadi', 'kilat', 'cepat', 'jam', 'kapan']],
-    ['Berapa lama link kadonya aktif?', 'Crove Bloom 7 hari, Crove Velvet 10 hari, dan Crove Royale 15 hari. Bisa diperpanjang bila perlu.', ['link', 'aktif', 'berlaku', 'expired', 'kadaluarsa', 'hari', 'masa']],
+    ['Berapa lama link kadonya aktif?', 'Crove Bloom 10 hari, Crove Velvet 20 hari, dan Crove Royale 1 bulan. Mau lebih lama? Bisa diperpanjang +Rp10rb untuk 7 hari atau +Rp25rb untuk 30 hari.', ['link', 'aktif', 'berlaku', 'perpanjang', 'expired', 'kadaluarsa', 'hari', 'masa']],
     ['Bisa revisi?', 'Bisa. Crove Bloom 1× revisi teks, Crove Velvet 2× revisi, dan Crove Royale revisi sampai kamu puas.', ['revisi', 'ubah', 'ganti', 'salah', 'edit']],
     ['Lagu apa yang bisa dipakai?', 'Kami sediakan musik yang aman dipakai, seperti Happy Birthday dan lagu anak klasik. Lagu tertentu bisa didiskusikan dulu.', ['lagu', 'musik', 'song', 'suara']],
     ['Bagaimana dengan foto yang saya kirim?', 'Foto hanya dipakai untuk kadomu dan tidak kami unggah untuk promosi tanpa izinmu. Setelah masa aktif habis, file kadonya kami hapus.', ['foto', 'gambar', 'photo', 'data']],
